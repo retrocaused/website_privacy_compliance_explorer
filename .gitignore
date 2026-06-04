@@ -1,0 +1,9 @@
+# This repo holds only prebuilt explorers + curated docs. Keep it clean.
+
+# Stray zips / archives of built explorers (not source)
+*.zip
+*.tar.gz
+
+# OS / editor
+.DS_Store
+*.swp

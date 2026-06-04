@@ -1,0 +1,32 @@
+name: Report a problem
+description: A compliance-content error, a broken link/source, or a UI/technical bug
+title: "[report] "
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options:
+        - Compliance content error / correction
+        - Broken link or source
+        - UI / technical bug
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Which explorer / page
+      placeholder: "e.g. by-jurisdiction.html, or the live URL"
+  - type: textarea
+    id: what
+    attributes:
+      label: What's wrong
+      description: What you saw and what you expected. For a content correction, link the primary source (statute/regulator) if you can.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: >
+        Reminder: this is an educational reference, **not legal advice**. Content
+        corrections are welcome and reviewed, but "we checked this" means the
+        maintainer's diligence against primary sources — not a lawyer's review.
